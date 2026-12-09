@@ -1,6 +1,8 @@
 # johannesnevels.nl
 
-Plain static site: `index.html`, `styles.css`, `img/`, favicons. No build step, no JavaScript, no external fonts or trackers.
+Plain static site, no build step: `index.html` (English) and `nl/index.html` (Dutch, same structure), one `styles.css`, a small `site.js` (arrow buttons on the screenshot rows), `404.html`, `robots.txt`, `sitemap.xml` and `img/`. No external fonts or trackers. Paths start with `/`, so preview it from the site root.
+
+When you change text, change it in both languages. Update `lastmod` in `sitemap.xml` when content changes.
 
 ## Preview locally
 

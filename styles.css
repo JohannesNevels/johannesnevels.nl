@@ -1,9 +1,9 @@
 /* VOICE   everyday-personal: confident, calm, product-like
    IDEA    an App Store developer page: the person, then the apps, each app in its own colours
-   PICTURE full-bleed portrait on the bridge; below it, each app's App Store screenshots as a scrolling strip
+   PICTURE black-and-white portrait filling the right half of the first screen; below it, each app's App Store screenshots as a scrolling strip
    COLOUR  white / near-black ground, ink, one iOS blue accent; Panolo terracotta and Momentje blush lead their own bands
    TYPE    system UI (SF Pro on Apple devices), heavy display weights, regular text
-   LAYOUT  laptop: photo full width with the name in its lower-left corner; phone: photo, then name and buttons under it */
+   LAYOUT  laptop: name and intro left, portrait right to the edge; phone: portrait, then name and buttons under it */
 
 :root {
   color-scheme: light dark;
@@ -56,18 +56,32 @@ p:last-child { margin-bottom: 0; }
 .btn:focus-visible, .nav a:focus-visible, .card a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
-/* Hero */
-.hero { position: relative; background: #1a1d22; }
-.hero img { width: 100%; height: min(84svh, 820px); min-height: 520px; object-fit: cover; object-position: 68% 40%; }
-.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(8, 10, 14, .82) 0%, rgba(8, 10, 14, .45) 38%, rgba(8, 10, 14, 0) 68%), linear-gradient(to right, rgba(8, 10, 14, .55), rgba(8, 10, 14, 0) 60%); }
-.hero-text { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; color: #fff; padding-bottom: clamp(40px, 6vw, 80px); }
-.hero-text .wrap { max-width: var(--wrap); }
-.hero h1 { font-size: clamp(48px, 8vw, 104px); font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; }
-.hero .role { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; margin: 0 0 14px; opacity: .92; }
-.hero .lede { max-width: 34em; font-size: clamp(17px, 1.6vw, 20px); color: rgba(255, 255, 255, .86); margin: 20px 0 28px; }
-.hero .btn-primary { background: #fff; color: #111; }
-.hero .btn-ghost { color: #fff; border-color: rgba(255, 255, 255, .55); }
-.hero .btn-ghost:hover { background: rgba(255, 255, 255, .12); }
+/* Hero: text left, portrait right to the screen edge */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: min(80svh, 720px); background: var(--bg); border-bottom: 1px solid var(--line); }
+.hero-text { align-self: center; padding: clamp(48px, 6vw, 88px) clamp(24px, 4vw, 64px) clamp(48px, 6vw, 88px) max(5vw, 16px, calc((100vw - var(--wrap)) / 2)); }
+.hero figure { margin: 0; position: relative; min-height: 360px; background: #2a2a2a; }
+.hero figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 66% 35%; }
+.hero h1 { font-size: clamp(48px, 6.2vw, 92px); font-weight: 800; letter-spacing: -0.035em; line-height: 0.98; }
+.hero .role { font-size: clamp(19px, 2vw, 24px); font-weight: 600; margin: 0 0 14px; color: var(--muted); }
+.hero .lede { max-width: 30em; font-size: clamp(17px, 1.5vw, 20px); color: var(--muted); margin: 22px 0 30px; }
+.hero .btn-primary { background: var(--ink); color: var(--bg); }
+.hero .btn-ghost { color: var(--ink); border-color: var(--line); }
+.hero .btn-ghost:hover { background: var(--soft); }
+
+/* Screenshot strip arrows (mouse and trackpad only) */
+.strip-nav { width: var(--inner); margin: clamp(32px, 4vw, 48px) auto 0; display: flex; justify-content: flex-end; gap: 10px; }
+.strip-nav[hidden] { display: none; }
+.strip-nav + .strip { margin-top: 16px; }
+.strip-nav button { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: transparent; color: inherit; border: 1.5px solid color-mix(in srgb, currentColor 40%, transparent); cursor: pointer; }
+.strip-nav button:hover:not(:disabled) { background: color-mix(in srgb, currentColor 10%, transparent); }
+.strip-nav button:disabled { opacity: .3; cursor: default; }
+.strip-nav button:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+@media (hover: none) { .strip-nav { display: none; } }
+
+/* Language link and profile links */
+.nav .lang a { font-weight: 700; color: var(--ink); }
+.links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 22px; font-size: 16px; }
+.links a { font-weight: 600; text-underline-offset: 3px; }
 
 /* Section headings */
 .head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; margin-bottom: clamp(32px, 5vw, 56px); }
@@ -155,12 +169,10 @@ footer a { color: var(--muted); }
   .card.wide, .card.wide.banner .text { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 720px) {
-  .hero img { height: auto; min-height: 0; aspect-ratio: 4 / 3; object-position: 78% 30%; }
-  .hero::after { display: none; }
-  .hero-text { position: static; color: var(--ink); background: var(--bg); padding: 28px max(5vw, 16px) 8px; }
-  .hero .lede { color: var(--muted); }
-  .hero .btn-primary { background: var(--ink); color: var(--bg); }
-  .hero .btn-ghost { color: var(--ink); border-color: var(--line); }
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero figure { order: -1; min-height: 0; aspect-ratio: 4 / 3; }
+  .hero figure img { object-position: 64% 30%; }
+  .hero-text { padding: 28px max(5vw, 16px) 40px; }
   .grid { grid-template-columns: minmax(0, 1fr); }
   .skills li, .facts li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .nav .home span { display: none; }

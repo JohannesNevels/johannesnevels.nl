@@ -4,19 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Johannes Nevels | Mobile developer</title>
-  <meta name="description" content="Johannes Nevels builds iPhone and Android apps: more than ten years of native iOS work for Shell, NAM, LG, Albelli and Belsimpel, and now his own apps Panolo and Momentje.">
+  <meta name="description" content="Johannes Nevels builds iPhone and Android apps: more than 15 years of native iOS work for Shell, NAM, LG, Albelli and Belsimpel, and now his own apps Panolo and Momentje.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://johannesnevels.nl/">
+  <link rel="alternate" hreflang="en" href="https://johannesnevels.nl/">
+  <link rel="alternate" hreflang="nl" href="https://johannesnevels.nl/nl/">
+  <link rel="alternate" hreflang="x-default" href="https://johannesnevels.nl/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://johannesnevels.nl/">
   <meta property="og:title" content="Johannes Nevels | Mobile developer">
   <meta property="og:description" content="Native iOS apps for Shell, NAM, LG, Albelli and Belsimpel, and now my own: Panolo and Momentje.">
-  <meta property="og:image" content="https://johannesnevels.nl/img/og.jpg">
+  <meta property="og:image" content="https://johannesnevels.nl/img/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="nl_NL">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://johannesnevels.nl/#person",
+        "name": "Johannes Nevels",
+        "url": "https://johannesnevels.nl/",
+        "image": "https://johannesnevels.nl/img/johannes.webp",
+        "jobTitle": "Mobile developer",
+        "email": "mailto:info@johannesnevels.nl",
+        "sameAs": ["https://github.com/JohannesNevels"],
+        "knowsAbout": ["iOS development", "Swift", "SwiftUI", "Objective-C", "Flutter", "Android development", "Firebase"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://johannesnevels.nl/#website",
+        "url": "https://johannesnevels.nl/",
+        "name": "Johannes Nevels",
+        "inLanguage": ["en", "nl"],
+        "publisher": { "@id": "https://johannesnevels.nl/#person" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body id="top">
 
@@ -28,23 +61,22 @@
       <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li class="lang"><a href="/nl/" hreflang="nl" lang="nl" title="Nederlands">NL</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero">
-  <img src="img/johannes.webp" alt="Johannes Nevels on a bridge over an Amsterdam canal" width="2000" height="1320" fetchpriority="high">
   <div class="hero-text">
-    <div class="wrap">
-      <p class="role">Mobile developer</p>
-      <h1>Johannes Nevels</h1>
-      <p class="lede">I've been building mobile apps for more than ten years: native iOS apps for Shell, NAM, LG, Albelli and Belsimpel, and now my own apps for iPhone and Android.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#apps">See my apps</a>
-        <a class="btn btn-ghost" href="#contact">Get in touch</a>
-      </div>
+    <p class="role">Mobile developer</p>
+    <h1>Johannes Nevels</h1>
+    <p class="lede">I've been building mobile apps for more than 15 years: native iOS apps for Shell, NAM, LG, Albelli and Belsimpel, and now my own apps for iPhone and Android.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#apps">See my apps</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
     </div>
   </div>
+  <figure><img src="/img/johannes.webp" alt="Portrait of Johannes Nevels, smiling, in a Dutch street" width="1400" height="933" fetchpriority="high"></figure>
 </header>
 
 <main>
@@ -60,7 +92,7 @@
   <div class="wrap intro">
     <div>
       <div class="app-id">
-        <img src="img/panolo-icon.png" alt="" width="60" height="60">
+        <img src="/img/panolo-icon.png" alt="" width="60" height="60">
         <div><strong>Panolo</strong><span>Bread service for campsites and holiday parks</span></div>
       </div>
       <h3 id="panolo-title">Fresh bread in the morning, ordered the night before.</h3>
@@ -79,13 +111,17 @@
       </div>
     </div>
   </div>
+  <div class="strip-nav" hidden>
+    <button type="button" aria-label="Previous screenshots"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button type="button" aria-label="Next screenshots"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
   <ul class="strip" tabindex="0" aria-label="Panolo App Store screenshots">
-    <li><img src="img/panolo/1-order.webp" alt="Fresh bread, ordered the evening before: the Panolo order screen" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/panolo/2-remind.webp" alt="Forgot to order? A reminder notification at six in the evening" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/panolo/3-basket.webp" alt="Pay when you collect, or online as you order" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/panolo/4-done.webp" alt="Breakfast sorted: order confirmed, collect it in the morning" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/panolo/5-join.webp" alt="No account: guests join with their pitch number and surname" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/panolo/6-admin.webp" alt="For hosts: one list of every order each morning" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/panolo/1-order.webp" alt="Fresh bread, ordered the evening before: the Panolo order screen" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/panolo/2-remind.webp" alt="Forgot to order? A reminder notification at six in the evening" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/panolo/3-basket.webp" alt="Pay when you collect, or online as you order" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/panolo/4-done.webp" alt="Breakfast sorted: order confirmed, collect it in the morning" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/panolo/5-join.webp" alt="No account: guests join with their pitch number and surname" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/panolo/6-admin.webp" alt="For hosts: one list of every order each morning" width="560" height="1217" loading="lazy"></li>
   </ul>
 </section>
 
@@ -93,7 +129,7 @@
   <div class="wrap intro">
     <div>
       <div class="app-id">
-        <img src="img/momentje-icon.png" alt="" width="60" height="60">
+        <img src="/img/momentje-icon.png" alt="" width="60" height="60">
         <div><strong>Momentje</strong><span>Weekly check-in for couples</span></div>
       </div>
       <h3 id="momentje-title">One real conversation a week, just the two of you.</h3>
@@ -112,13 +148,17 @@
       </div>
     </div>
   </div>
+  <div class="strip-nav" hidden>
+    <button type="button" aria-label="Previous screenshots"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button type="button" aria-label="Next screenshots"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
   <ul class="strip" tabindex="0" aria-label="Momentje App Store screenshots">
-    <li><img src="img/momentje/1-q2.webp" alt="One good conversation a week: a question card" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/momentje/2-q3.webp" alt="You both get a say, and both get heard" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/momentje/3-themes.webp" alt="From light to deep, in thirteen questions: choosing themes" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/momentje/4-schedule.webp" alt="Pick your evening, with one gentle reminder" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/momentje/5-q7.webp" alt="The app asks, you two do the rest" width="560" height="1217" loading="lazy"></li>
-    <li><img src="img/momentje/6-end.webp" alt="Every week, one more momentje: the closing screen" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/momentje/1-q2.webp" alt="One good conversation a week: a question card" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/momentje/2-q3.webp" alt="You both get a say, and both get heard" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/momentje/3-themes.webp" alt="From light to deep, in thirteen questions: choosing themes" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/momentje/4-schedule.webp" alt="Pick your evening, with one gentle reminder" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/momentje/5-q7.webp" alt="The app asks, you two do the rest" width="560" height="1217" loading="lazy"></li>
+    <li><img src="/img/momentje/6-end.webp" alt="Every week, one more momentje: the closing screen" width="560" height="1217" loading="lazy"></li>
   </ul>
 </section>
 
@@ -131,7 +171,7 @@
 
     <div class="grid">
       <article class="card wide banner">
-        <figure><img src="img/belsimpel.webp" alt="Three screens of the Belsimpel app next to a QR code to download it" width="1400" height="386" loading="lazy"></figure>
+        <figure><img src="/img/belsimpel.webp" alt="Three screens of the Belsimpel app next to a QR code to download it" width="1400" height="386" loading="lazy"></figure>
         <div class="text">
           <h3>Belsimpel<span>Phones and subscriptions</span></h3>
           <div>
@@ -142,41 +182,41 @@
       </article>
 
       <article class="card">
-        <figure><img src="img/shell.webp" alt="An engineer holding a rugged tablet with the Shell maintenance app" width="1000" height="750" loading="lazy"></figure>
+        <figure><img src="/img/shell.webp" alt="An engineer holding a rugged tablet with the Shell maintenance app" width="1000" height="750" loading="lazy"></figure>
         <h3>Shell<span>Mobile maintenance app</span></h3>
         <p>Work packages moved from paper to tablet. Engineers get their jobs on the device and report back digitally, so the results reach the right team straight away and nothing gets printed for nothing.</p>
         <div class="meta"><span>Built at Peperzaken</span></div>
       </article>
 
       <article class="card">
-        <figure><img src="img/nam.webp" alt="Two NAM workers in hard hats at a gas site, one holding a tablet" width="1000" height="750" loading="lazy"></figure>
+        <figure><img src="/img/nam.webp" alt="Two NAM workers in hard hats at a gas site, one holding a tablet" width="1000" height="750" loading="lazy"></figure>
         <h3>NAM<span>Health, safety and environment app</span></h3>
         <p>An app for employees that puts safety front of mind on every site. More than 1,300 people at the NAM use it.</p>
         <div class="meta"><span>Built at Peperzaken</span></div>
       </article>
 
       <article class="card">
-        <figure class="contain"><img src="img/wedo.webp" alt="Wedo showing an Eurosonic Noorderslag event and friends who are going" width="555" height="737" loading="lazy"></figure>
+        <figure class="contain"><img src="/img/wedo.webp" alt="Wedo showing an Eurosonic Noorderslag event and friends who are going" width="555" height="737" loading="lazy"></figure>
         <h3>Wedo<span>Discover events through friends</span></h3>
         <p>Wedo lets you find events the way you do in real life: through the people you know. See what your friends are going to, join them right away, or get ideas for your own plans.</p>
       </article>
 
       <article class="card">
-        <figure><img src="img/albelli.webp" alt="The Albelli app on an iPad, showing a photo book called Beautiful Scotland" width="1000" height="750" loading="lazy"></figure>
+        <figure><img src="/img/albelli.webp" alt="The Albelli app on an iPad, showing a photo book called Beautiful Scotland" width="1000" height="750" loading="lazy"></figure>
         <h3>Albelli<span>Photo book app for iPad</span></h3>
         <p>An iPad app for designing and ordering photo books, calendars and other prints, with photo editing and cropping built in and an ordering flow that stays simple from start to finish.</p>
         <div class="meta"><span>Built at Peperzaken</span></div>
       </article>
 
       <article class="card">
-        <figure><img src="img/lg.webp" alt="Three iPhones showing the LG Service app" width="1000" height="750" loading="lazy"></figure>
+        <figure><img src="/img/lg.webp" alt="Three iPhones showing the LG Service app" width="1000" height="750" loading="lazy"></figure>
         <h3>LG<span>Service app for engineers</span></h3>
         <p>Every manual a service engineer needs, in their pocket. The app guides mechanics through fixing each type of device, without searching for the right paperwork.</p>
         <div class="meta"><span>Built at Peperzaken</span></div>
       </article>
 
       <article class="card">
-        <figure><img src="img/broadcasters.webp" alt="Regional broadcaster apps on an iPad, iPhones and an Android phone" width="1000" height="750" loading="lazy"></figure>
+        <figure><img src="/img/broadcasters.webp" alt="Regional broadcaster apps on an iPad, iPhones and an Android phone" width="1000" height="750" loading="lazy"></figure>
         <h3>Regional broadcasters<span>One framework, twelve apps</span></h3>
         <p>News, a radio player, missed broadcasts, live TV, Teletext, weather and traffic, built once and shipped as a separate app for each regional broadcaster.</p>
         <p class="stations">RTV Noord, RTV Oost, L1, West, RTV Utrecht, Brabant, RTV Drenthe, Zeeland, Gelderland, RTV Rijnmond, RTV Flevoland and RTV Noord-Holland.</p>
@@ -184,7 +224,7 @@
       </article>
 
       <article class="card wide">
-        <figure><img src="img/samcpr.webp" alt="Hands doing chest compressions while an Apple Watch shows the rhythm" width="1000" height="750" loading="lazy"></figure>
+        <figure><img src="/img/samcpr.webp" alt="Hands doing chest compressions while an Apple Watch shows the rhythm" width="1000" height="750" loading="lazy"></figure>
         <div>
           <h3>SamCPR<span>Saving lives with your smartwatch</span></h3>
           <p style="margin-top:18px">A proof of concept that turns an Apple Watch into a CPR coach. It tracks your chest compressions and tells you how to keep going until help arrives.</p>
@@ -199,7 +239,7 @@
   <div class="wrap">
     <div>
       <h2>About me</h2>
-      <p>I've been building mobile apps for more than ten years, most of that time as a native iOS developer. Along the way I've written apps in Objective-C, Swift and SwiftUI, from storyboard layouts to modern declarative UI, for clients large and small.</p>
+      <p>I've been building mobile apps for more than 15 years, most of that time as a native iOS developer. Along the way I've written apps in Objective-C, Swift and SwiftUI, from storyboard layouts to modern declarative UI, for clients large and small.</p>
       <p>Lately I build my own products from start to finish with Flutter, which lets me ship to iPhone, Android and the web from one codebase, and run the backend myself on Firebase and Stripe.</p>
       <p>I like the whole journey: shaping the idea, designing the screens, writing the code and getting the app through review and into people's hands. If you have an app in mind, I'd be glad to help.</p>
     </div>
@@ -218,6 +258,7 @@
     <div>
       <p>Tell me about your idea or your project, and I'll get back to you.</p>
       <a class="btn" href="mailto:info@johannesnevels.nl">info@johannesnevels.nl</a>
+      <div class="links"><a href="https://github.com/JohannesNevels" rel="me">GitHub</a></div>
     </div>
   </div>
 </section>
@@ -227,9 +268,11 @@
 <footer>
   <div class="wrap">
     <span>© 2026 Johannes Nevels</span>
-    <span><a href="https://panolo.eu">panolo.eu</a> · <a href="https://momentje.nu">momentje.nu</a></span>
+    <span><a href="https://panolo.eu">panolo.eu</a> · <a href="https://momentje.nu">momentje.nu</a> · <a href="https://github.com/JohannesNevels" rel="me">GitHub</a> · <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></span>
   </div>
 </footer>
+
+<script src="/site.js" defer></script>
 
 </body>
 </html>

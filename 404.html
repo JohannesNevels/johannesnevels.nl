@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found | Johannes Nevels</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .lost { min-height: 70svh; display: grid; align-content: center; gap: clamp(40px, 6vw, 72px); }
+    .lost .wrap { width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); gap: 40px 64px; }
+    .lost .code { font-size: clamp(72px, 12vw, 140px); font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: var(--line); }
+    .lost h1 { font-size: clamp(30px, 3.6vw, 40px); font-weight: 800; margin-bottom: 14px; }
+    .lost p { color: var(--muted); margin-bottom: 22px; }
+    .lost .btn { background: var(--ink); color: var(--bg); }
+  </style>
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap"><a class="home" href="/">Johannes<span> Nevels</span></a></div>
+</nav>
+<main class="band lost">
+  <div class="wrap"><p class="code" aria-hidden="true">404</p></div>
+  <div class="wrap">
+    <div>
+      <h1>Page not found</h1>
+      <p>This page doesn't exist, or it moved when the site was rebuilt.</p>
+      <a class="btn" href="/">Go to the homepage</a>
+    </div>
+    <div lang="nl">
+      <h1>Pagina niet gevonden</h1>
+      <p>Deze pagina bestaat niet, of is verhuisd toen de site opnieuw werd gebouwd.</p>
+      <a class="btn" href="/nl/">Naar de homepage</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
